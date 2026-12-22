@@ -1,0 +1,608 @@
+
+/* =====================================================
+   AGRITECHGRID - RESPONSIVE STYLESHEET
+   Desktop | Laptop | Tablet | Mobile
+===================================================== */
+
+
+/* ==============================
+   1. LARGE LAPTOPS AND DESKTOPS
+============================== */
+
+@media screen and (max-width: 1200px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .intro-container,
+    .about-container {
+        gap: 40px;
+    }
+
+}
+
+
+/* ==============================
+   2. LAPTOPS AND SMALL DESKTOPS
+============================== */
+
+@media screen and (max-width: 992px) {
+
+    .section-padding {
+        padding: 80px 0;
+    }
+
+    /* Navigation */
+
+    .navbar {
+        min-height: 75px;
+    }
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    /* Hero */
+
+    .hero {
+        min-height: 580px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    /* Introduction */
+
+    .intro-container,
+    .about-container {
+        gap: 35px;
+    }
+
+    .intro-image {
+        height: 350px;
+    }
+
+    .about-image {
+        height: 380px;
+    }
+
+    /* Cards */
+
+    .evolution-image {
+        height: 240px;
+    }
+
+    .resource-card img {
+        height: 160px;
+    }
+
+    .guide-card img {
+        height: 200px;
+    }
+
+    .technology-card img {
+        height: 200px;
+    }
+
+    /* Contact */
+
+    .contact-content {
+        gap: 30px;
+        padding: 30px;
+    }
+
+}
+
+
+/* ==============================
+   3. TABLETS
+============================== */
+
+@media screen and (max-width: 768px) {
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+
+    /* Navigation */
+
+    .navbar {
+        min-height: 72px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+        z-index: 1002;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        padding: 12px 5% 20px;
+
+        background: #ffffff;
+        border-top: 1px solid var(--border);
+        box-shadow: var(--shadow);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transform: translateY(-10px);
+        transition: var(--transition);
+    }
+
+    .nav-links.show {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-link {
+        display: block;
+        padding: 13px 5px;
+        font-size: 14px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-link::after {
+        display: none;
+    }
+
+    .nav-link.active {
+        color: var(--primary);
+        background: var(--primary-light);
+        padding-left: 12px;
+        border-radius: 5px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 560px;
+        background-position: center;
+    }
+
+    .hero-container {
+        padding-top: 75px;
+        padding-bottom: 105px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+
+    /* Introduction and About */
+
+    .intro-container,
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .intro-content h2,
+    .about-content h2 {
+        font-size: 35px;
+    }
+
+    .intro-image,
+    .about-image {
+        height: 350px;
+    }
+
+
+    /* Evolution */
+
+    .evolution-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .evolution-image {
+        height: 200px;
+    }
+
+    .evolution-content {
+        padding: 20px;
+    }
+
+    .evolution-content h3 {
+        font-size: 19px;
+    }
+
+
+    /* AI Tools */
+
+    .resource-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .resource-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Farming Guide */
+
+    .guide-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .guide-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Technology */
+
+    .technology-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* Future */
+
+    .future-section {
+        padding: 75px 0;
+    }
+
+
+    /* Contact */
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 28px;
+    }
+
+
+    /* Footer */
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+}
+
+
+/* ==============================
+   4. MOBILE PHONES
+============================== */
+
+@media screen and (max-width: 576px) {
+
+    .section-padding {
+        padding: 55px 0;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+
+    /* Navigation */
+
+    .navbar {
+        min-height: 68px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .logo-icon {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        top: 68px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 560px;
+        background-position: 58% center;
+    }
+
+    .hero-container {
+        padding-top: 65px;
+        padding-bottom: 110px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+        line-height: 1.25;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 270px;
+    }
+
+    .hero-bottom {
+        padding: 13px 0;
+    }
+
+    .hero-bottom p {
+        font-size: 10px;
+        letter-spacing: 0.5px;
+    }
+
+
+    /* Section Headings */
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .section-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+
+    /* Introduction */
+
+    .intro-content h2,
+    .about-content h2 {
+        font-size: 30px;
+    }
+
+    .intro-content p,
+    .about-content p {
+        font-size: 14px;
+    }
+
+    .intro-image,
+    .about-image {
+        height: 270px;
+    }
+
+    .image-caption {
+        left: 12px;
+        bottom: 12px;
+        padding: 10px 14px;
+    }
+
+
+    /* Evolution */
+
+    .evolution-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .evolution-image {
+        height: 230px;
+    }
+
+    .evolution-content {
+        padding: 22px;
+    }
+
+    .evolution-content h3 {
+        font-size: 21px;
+    }
+
+
+    /* AI Tool */
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .resource-card:last-child {
+        grid-column: auto;
+    }
+
+    .resource-card img {
+        height: 210px;
+    }
+
+
+    /* Farming Guide */
+
+    .guide-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .guide-card:last-child {
+        grid-column: auto;
+    }
+
+    .guide-card img {
+        height: 220px;
+    }
+
+
+    /* Technology */
+
+    .technology-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .technology-card img {
+        height: 210px;
+    }
+
+
+    /* Future */
+
+    .future-section {
+        padding: 65px 0;
+    }
+
+    .future-section h2 {
+        font-size: 31px;
+    }
+
+    .future-section p {
+        font-size: 14px;
+    }
+
+
+    /* Contact */
+
+    .contact-content {
+        padding: 22px 18px;
+    }
+
+    .contact-info h3 {
+        font-size: 22px;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding-top: 45px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-bottom: 35px;
+    }
+
+    .footer-brand p {
+        max-width: 100%;
+    }
+
+    .footer-bottom {
+        padding: 18px 10px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+
+}
+
+
+/* ==============================
+   5. VERY SMALL MOBILE PHONES
+============================== */
+
+@media screen and (max-width: 360px) {
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-label {
+        font-size: 9px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .intro-content h2,
+    .about-content h2 {
+        font-size: 27px;
+    }
+
+    .evolution-content h3 {
+        font-size: 19px;
+    }
+
+}
